@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SHAIKH | Personal Website</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f4ff;
+    color: #222;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 12px #ddd;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #7734db;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #9c27b0;
+}
+
+/* Hero */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+    background: linear-gradient(135deg,
+        #7b2ff7, #f107a3, #ff8c42);
+    color: white;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 8vw, 65px);
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: white;
+    color: #7734db;
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.08);
+}
+
+/* Sections */
+section {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #7734db;
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* Skills */
+.skills {
+    background: #eee7ff;
+}
+
+.skill-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background: linear-gradient(135deg,#7734db,#f107a3);
+    color: white;
+    padding: 17px 30px;
+    border-radius: 15px;
+    font-weight: bold;
+}
+
+/* Projects */
+.project-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.project {
+    background: white;
+    padding: 30px;
+    width: 260px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px #ddd;
+    transition: 0.3s;
+}
+
+.project:hover {
+    transform: translateY(-8px);
+}
+
+.project h3 {
+    color: #e91e9b;
+    margin-bottom: 12px;
+}
+
+/* Contact */
+.contact {
+    background: linear-gradient(135deg,#7734db,#f107a3);
+    color: white;
+}
+
+.contact h2 {
+    color: white;
+}
+
+.contact a {
+    color: white;
+}
+
+/* Footer */
+footer {
+    background: #211333;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Mobile */
+@media(max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav>
+    <div class="logo">SHAIKH.</div>
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- Home -->
+<div class="hero" id="home">
+    <h1>Hello, I'm SHAIKH</h1>
+    <p>Welcome to my personal website!</p>
+    <p>Dream Big. Work Hard. Stay Humble.</p>
+    <a href="#about" class="btn">Explore My Website</a>
+</div>
+
+<!-- About -->
+<section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+        Hello! I'm Shaikh. Welcome to my personal space
+        on the internet. I love learning new things,
+        exploring technology and building creative ideas.
+        This website is where I share my interests,
+        skills and projects.
+    </p>
+</section>
+
+<!-- Skills -->
+<section class="skills" id="skills">
+    <h2>My Skills</h2>
+    <div class="skill-list">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Creativity</div>
+        <div class="skill">Communication</div>
+    </div>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2>My Projects</h2>
+    <div class="project-list">
+
+        <div class="project">
+            <h3>My First Website</h3>
+            <p>A colorful personal website made using HTML and CSS.</p>
+        </div>
+
+        <div class="project">
+            <h3>Creative Ideas</h3>
+            <p>Exploring creative ideas and digital projects.</p>
+        </div>
+
+        <div class="project">
+            <h3>Future Projects</h3>
+            <p>More exciting projects coming soon!</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <p>Want to connect? Send me an email!</p>
+    <br>
+    <a class="btn" href="mailto:your-email@example.com">
+        Email Me
+    </a>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 SHAIKH. All Rights Reserved.</p>
+    <p>Made with ❤️</p>
+</footer>
+
+</body>
+</html>
